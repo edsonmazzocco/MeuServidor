@@ -1,0 +1,40 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Geladeira",
+      "preco": 500,
+      "ativo": true,
+      "estoque": 50
+    },
+    {
+      "id": 2,
+      "nome": "Televisão",
+      "preco": 799,
+      "ativo": true,
+      "estoque": 110
+    },
+    {
+      "id": 4,
+      "nome": "Notebook",
+      "preco": 1499,
+      "ativo": true,
+      "estoque": 70
+    },
+    {
+      "id": 5,
+      "nome": "Fogão",
+      "preco": 299,
+      "ativo": true,
+      "estoque": 200
+    },
+    {
+      "id": 6,
+      "nome": "Ventilador",
+      "preco": 99,
+      "ativo": true,
+      "estoque": 50
+    }
+  ],
+  "contador_produtos": 7
+}
